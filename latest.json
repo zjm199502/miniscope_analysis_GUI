@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0+mac.1",
+  "public_version": "0.5.0",
+  "mac_build": 1,
+  "qt": "6.8.3",
+  "min_base": "0.5.0",
+  "notes": "修复 Apple Silicon Mac 辅助功能查询期间界面闪退。安装后请重启应用。",
+  "page": "https://github.com/zjm199502/miniscope_analysis_GUI/tree/mac-client-updates",
+  "patch": {
+    "url": "https://raw.githubusercontent.com/zjm199502/miniscope_analysis_GUI/mac-client-updates/mini-0.5.0-mac-build1.zip",
+    "file": "mini-0.5.0-mac-build1.zip",
+    "size": 750433,
+    "sha256": "566b0f7c2f629dd178c26f3693abaec331338a4639b3bd046bbb99d99617effc"
+  }
+}
